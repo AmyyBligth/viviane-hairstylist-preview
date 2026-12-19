@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viviane Hairstylist — Extensions, highlights and cuts in Orlando</title>
+<meta name="description" content="Viviane Xavier, hairstylist in Orlando, FL. Extensions, highlights and personalized cuts, with 25 years of experience and a 5.0 rating on Google. Book on WhatsApp or Square.">
+<meta property="og:title" content="Viviane Hairstylist — Orlando, FL">
+<meta property="og:description" content="Extensions, highlights and cuts by Viviane Xavier. 25 years behind the chair. Book on WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,560;9..144,680&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* hallmark: custom direction, morena-iluminada strand system, dark espresso led, no eyebrow, no numbered markers, no invented proof
+   critique: hero is type and strands, not a stock photo; the composer is the signature and carries the booking job */
+:root{
+  --espresso:#1c110a;
+  --bark:#2a1a10;
+  --bark-2:#38220f;
+  --caramel:#c98a4b;
+  --honey:#e6bc7d;
+  --copper:#b45f33;
+  --porcelain:#f6ecdd;
+  --porcelain-2:#efe0cb;
+  --ink:#241408;
+  --ink-soft:#5a4230;
+  --line-dark:rgba(230,188,125,.28);
+  --line-light:rgba(36,20,8,.18);
+  --wa:#1e7a4c;
+  --wa-dark:#16603b;
+  --focus:#ffb25e;
+  --font-display:"Fraunces",Georgia,serif;
+  --font-body:"Archivo",system-ui,-apple-system,sans-serif;
+  --ease-out:cubic-bezier(.23,1,.32,1);
+  --strand:linear-gradient(180deg,#2a1a10 0%,#6b3d1e 34%,#c98a4b 68%,#e6bc7d 100%);
+  --wrap:1180px;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font-body);background:var(--espresso);color:var(--porcelain);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--font-display);font-weight:560;line-height:1.04;margin:0;overflow-wrap:break-word;min-width:0}
+p{margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:13px 26px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform 160ms var(--ease-out),background-color 160ms ease,color 160ms ease}
+.btn:active{transform:scale(.97)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:var(--wa-dark)}
+.btn-ghost{background:transparent;color:var(--porcelain);border-color:var(--line-dark)}
+.btn-ghost:hover{border-color:var(--honey);color:var(--honey)}
+.btn-dark{background:var(--ink);color:var(--porcelain)}
+.btn-dark:hover{background:var(--bark-2)}
+/* header */
+header{position:absolute;inset:0 0 auto 0;z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-top:20px;padding-bottom:20px}
+.wordmark{text-decoration:none;line-height:1}
+.wordmark b{font-family:var(--font-display);font-weight:680;font-size:24px;letter-spacing:.01em;display:block}
+.wordmark span{font-size:13px;color:var(--honey)}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{text-decoration:none;font-size:15px;font-weight:600;color:var(--porcelain)}
+.nav-links a:hover{color:var(--honey)}
+.nav .btn{min-height:46px;padding:10px 20px}
+/* hero */
+.hero{position:relative;padding:128px 0 74px;background:radial-gradient(1100px 620px at 88% -10%,var(--bark-2) 0%,transparent 62%),var(--espresso)}
+.strands{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.strands i{position:absolute;top:-6%;bottom:-6%;width:3px;border-radius:3px;background:var(--strand);opacity:.5;transform:rotate(4deg)}
+.strands i:nth-child(1){right:9%;opacity:.85;width:5px}
+.strands i:nth-child(2){right:13%;opacity:.45}
+.strands i:nth-child(3){right:17.5%;opacity:.65;width:4px}
+.strands i:nth-child(4){right:22%;opacity:.3}
+.strands i:nth-child(5){right:5%;opacity:.35}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:48px;align-items:end}
+.hero h1{font-size:clamp(52px,8.4vw,104px);letter-spacing:-.01em}
+.hero h1 .glow{color:var(--honey)}
+.hero-sub{margin-top:22px;font-size:clamp(18px,2.2vw,22px);color:#e9d9c3;max-width:34ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero-note{margin-top:16px;font-size:14.5px;color:#cdb294}
+.hero-card{background:rgba(42,26,16,.72);border:1px solid var(--line-dark);border-radius:20px;padding:26px;backdrop-filter:blur(6px)}
+.hero-card h2{font-size:26px;margin-bottom:6px}
+.hero-card p{color:#e9d9c3;font-size:15.5px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+.fact b{font-family:var(--font-display);font-size:34px;font-weight:680;color:var(--honey);display:block;line-height:1}
+.fact span{font-size:13.5px;color:#cdb294;display:block;margin-top:5px}
+/* sections */
+section{padding:84px 0}
+.light{background:var(--porcelain);color:var(--ink)}
+.light .lede{color:var(--ink-soft)}
+h2.title{font-size:clamp(36px,5vw,58px);max-width:16ch}
+.lede{margin-top:16px;font-size:18.5px;max-width:58ch;color:#e9d9c3}
+/* composer */
+.composer{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:44px;margin-top:44px;align-items:start}
+fieldset{border:0;margin:0 0 30px;padding:0}
+legend{font-weight:700;font-size:17px;margin-bottom:14px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.chip label{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:11px 18px;border:1.5px solid var(--line-light);border-radius:999px;font-weight:600;font-size:15.5px;cursor:pointer;background:#fff8ee;transition:border-color 140ms ease,background-color 140ms ease,transform 140ms var(--ease-out)}
+.chip label:active{transform:scale(.97)}
+.chip input:checked+label{border-color:var(--ink);background:var(--ink);color:var(--porcelain)}
+.chip input:focus-visible+label{outline:3px solid var(--copper);outline-offset:3px}
+.swatch{width:26px;height:26px;border-radius:50%;flex:none;border:1px solid rgba(36,20,8,.25)}
+.sw-morena{background:linear-gradient(160deg,#2a1a10 20%,#8a5527 58%,#e6bc7d)}
+.sw-copper{background:linear-gradient(160deg,#4a1e0d 15%,#b45f33 60%,#e08a4e)}
+.sw-blonde{background:linear-gradient(160deg,#6b4a26 10%,#d9ae6d 55%,#f2ddae)}
+.sw-smooth{background:linear-gradient(160deg,#170d07 30%,#4a2c17 70%,#8a5527)}
+.field label{display:block;font-weight:700;font-size:15px;margin-bottom:8px}
+.field input,.field textarea{width:100%;font:inherit;font-size:16px;padding:13px 16px;border:1.5px solid var(--line-light);border-radius:14px;background:#fff8ee;color:var(--ink)}
+.field textarea{min-height:84px;resize:vertical}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.preview{position:sticky;top:24px;background:var(--espresso);color:var(--porcelain);border-radius:22px;padding:28px;overflow:hidden}
+.preview::before{content:"";position:absolute;inset:0 auto 0 0;width:7px;background:var(--strand)}
+.preview h3{font-size:24px;margin-bottom:16px}
+.bubble{background:#f3e7d3;color:var(--ink);border-radius:18px 18px 18px 6px;padding:18px 20px;font-size:16px;white-space:pre-line;min-height:150px}
+.preview .btn{width:100%;margin-top:20px}
+.preview small{display:block;margin-top:14px;color:#cdb294;font-size:13.5px;line-height:1.5}
+.alt-book{margin-top:18px;font-size:15px;color:var(--ink-soft)}
+.alt-book a{font-weight:700;color:var(--ink)}
+/* specialties */
+.spec-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:48px;border-top:1px solid var(--line-dark)}
+.spec{padding:32px 30px 8px 0}
+.spec+.spec{border-left:1px solid var(--line-dark);padding-left:30px}
+.spec .bar{height:6px;border-radius:3px;margin-bottom:22px}
+.spec h3{font-size:30px;margin-bottom:12px}
+.spec p{color:#e9d9c3;font-size:16px}
+.spec a{display:inline-block;margin-top:16px;font-weight:700;color:var(--honey);text-decoration:none}
+.spec a:hover{text-decoration:underline}
+/* work */
+.work-list{margin-top:44px;border-top:1px solid var(--line-light)}
+.work{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:26px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--line-light);text-decoration:none}
+.work time{font-size:14.5px;font-weight:700;color:var(--copper)}
+.work h3{font-size:27px}
+.work p{color:var(--ink-soft);margin-top:6px;max-width:62ch}
+.work .see{font-weight:700;white-space:nowrap;color:var(--ink)}
+.work:hover h3{color:var(--copper)}
+/* services */
+.menu{margin-top:44px;columns:2;column-gap:64px}
+.menu-item{display:flex;justify-content:space-between;gap:22px;padding:16px 0;border-bottom:1px solid var(--line-dark);break-inside:avoid}
+.menu-item h3{font-family:var(--font-body);font-size:17px;font-weight:700}
+.menu-item p{font-size:14px;color:#cdb294;margin-top:3px}
+.menu-item .price{font-family:var(--font-display);font-size:21px;color:var(--honey);white-space:nowrap;text-align:right}
+.menu-note{margin-top:22px;font-size:14.5px;color:#cdb294;max-width:70ch}
+/* visit */
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;margin-top:10px}
+.visit h3{font-size:28px;margin-bottom:14px}
+.visit p,.visit li{color:var(--ink-soft)}
+.visit ul{list-style:none;margin:0;padding:0}
+.visit li{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px solid var(--line-light);color:var(--ink)}
+.visit li span:first-child{font-weight:600}
+.faq{margin-top:64px;max-width:820px}
+details{border-bottom:1px solid var(--line-light);padding:6px 0}
+summary{cursor:pointer;font-weight:700;font-size:17.5px;padding:14px 0;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;font-family:var(--font-display);font-size:24px;color:var(--copper)}
+details[open] summary::after{content:"–"}
+details p{color:var(--ink-soft);padding:0 0 18px;max-width:66ch}
+/* footer */
+footer{background:var(--espresso);padding:72px 0 44px}
+.foot-name{font-family:var(--font-display);font-weight:680;font-size:clamp(44px,7vw,84px);line-height:1}
+.foot-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;margin-top:36px;padding-top:30px;border-top:1px solid var(--line-dark);font-size:15px;color:#cdb294}
+.foot-grid a{color:var(--porcelain);font-weight:600;text-decoration:none}
+.foot-grid a:hover{color:var(--honey)}
+.sticky-cta{display:none}
+@media (max-width:900px){
+  .nav-links a:not(.btn){display:none}
+  .hero{padding:112px 0 58px}
+  .hero-grid,.composer,.visit{grid-template-columns:minmax(0,1fr)}
+  .preview{position:static}
+  .spec-grid{grid-template-columns:minmax(0,1fr)}
+  .spec{padding:28px 0 4px}
+  .spec+.spec{border-left:0;padding-left:0}
+  .menu{columns:1}
+  .work{grid-template-columns:minmax(0,1fr);gap:6px}
+  .work .see{margin-top:6px}
+  section{padding:62px 0}
+  .fields{grid-template-columns:minmax(0,1fr)}
+  body{padding-bottom:78px}
+  .sticky-cta{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:20}
+  .sticky-cta .btn{flex:1;box-shadow:0 14px 34px rgba(0,0,0,.4)}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HairSalon","name":"Viviane Hairstylist","founder":{"@type":"Person","name":"Viviane Xavier"},"telephone":"+1-407-285-2243","address":{"@type":"PostalAddress","streetAddress":"12211 Regency Village Dr, Suite 12","addressLocality":"Orlando","addressRegion":"FL","postalCode":"32821","addressCountry":"US"},"openingHours":["Tu-Fr 09:30-17:00","Sa 10:00-17:00"],"sameAs":["https://www.instagram.com/hairstylistsviviane"]}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="wordmark" href="#top"><b>Viviane</b><span>hairstylist, Orlando</span></a>
+    <nav class="nav-links" aria-label="Page">
+      <a href="#book">Build your appointment</a>
+      <a href="#services">Services</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn-wa" href="https://wa.me/14072852243?text=Hi%20Viviane!%20I%20found%20you%20through%20your%20website%20and%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">WhatsApp Viviane</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="strands" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Dark roots.<br><span class="glow">Light where<br>it belongs.</span></h1>
+        <p class="hero-sub">Extensions, highlights and personalized cuts by Viviane Xavier, in her Orlando suite.</p>
+        <div class="hero-actions">
+          <a class="btn btn-wa" href="#book">Build your appointment</a>
+          <a class="btn btn-ghost" href="https://www.instagram.com/hairstylistsviviane" target="_blank" rel="noopener">See her work on Instagram</a>
+        </div>
+        <p class="hero-note">You message Viviane herself. No front desk, no call center.</p>
+      </div>
+      <aside class="hero-card" aria-label="About Viviane">
+        <h2>One chair, one pair of hands</h2>
+        <p>Viviane describes her work as enhancing each woman's own beauty with modern technique, precision and a natural, elegant finish, with hair health first.</p>
+        <div class="facts">
+          <div class="fact"><b>25</b><span>years of experience</span></div>
+          <div class="fact"><b>5.0</b><span>rating on Google, 49 reviews</span></div>
+          <div class="fact"><b>356</b><span>posts of her own work</span></div>
+          <div class="fact"><b>Suite 12</b><span>MNA Salon Suites, Orlando</span></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <section class="light" id="book">
+    <div class="wrap">
+      <h2 class="title">Tell her where your hair is, and where it is going</h2>
+      <p class="lede">Pick a finish, say what your hair looks like today, choose a day. The message writes itself, and WhatsApp opens with it ready to send.</p>
+      <div class="composer">
+        <form id="composer" aria-label="Build your WhatsApp appointment message">
+          <fieldset>
+            <legend>The finish you want</legend>
+            <div class="chips" id="finish-chips">
+              <span class="chip"><input type="radio" name="finish" id="f-morena" value="a morena iluminada (dimensional brunette highlights)" data-service="Highlights" checked><label for="f-morena"><span class="swatch sw-morena" aria-hidden="true"></span>Morena iluminada</label></span>
+              <span class="chip"><input type="radio" name="finish" id="f-copper" value="a copper color transformation" data-service="Full color"><label for="f-copper"><span class="swatch sw-copper" aria-hidden="true"></span>Copper</label></span>
+              <span class="chip"><input type="radio" name="finish" id="f-blonde" value="blonde highlights with extensions for length and volume" data-service="Extensions"><label for="f-blonde"><span class="swatch sw-blonde" aria-hidden="true"></span>Blonde and extensions</label></span>
+              <span class="chip"><input type="radio" name="finish" id="f-smooth" value="a smooth, frizz-controlled finish" data-service="Brazilian keratin"><label for="f-smooth"><span class="swatch sw-smooth" aria-hidden="true"></span>Smooth and frizz-free</label></span>
+              <span class="chip"><input type="radio" name="finish" id="f-cut" value="a personalized haircut" data-service="Haircut"><label for="f-cut">Just a great cut</label></span>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Your hair today</legend>
+            <div class="chips">
+              <span class="chip"><input type="radio" name="current" id="c-dark" value="dark brunette, no color" checked><label for="c-dark">Dark brunette</label></span>
+              <span class="chip"><input type="radio" name="current" id="c-high" value="already highlighted"><label for="c-high">Already highlighted</label></span>
+              <span class="chip"><input type="radio" name="current" id="c-blonde" value="blonde"><label for="c-blonde">Blonde</label></span>
+              <span class="chip"><input type="radio" name="current" id="c-red" value="copper or red"><label for="c-red">Copper or red</label></span>
+              <span class="chip"><input type="radio" name="current" id="c-ext" value="wearing extensions that need maintenance"><label for="c-ext">Extensions in</label></span>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>A day that works for you</legend>
+            <div class="chips">
+              <span class="chip"><input type="radio" name="day" id="d-tue" value="Tuesday"><label for="d-tue">Tuesday</label></span>
+              <span class="chip"><input type="radio" name="day" id="d-wed" value="Wednesday"><label for="d-wed">Wednesday</label></span>
+              <span class="chip"><input type="radio" name="day" id="d-thu" value="Thursday"><label for="d-thu">Thursday</label></span>
+              <span class="chip"><input type="radio" name="day" id="d-fri" value="Friday" checked><label for="d-fri">Friday</label></span>
+              <span class="chip"><input type="radio" name="day" id="d-sat" value="Saturday"><label for="d-sat">Saturday</label></span>
+            </div>
+          </fieldset>
+          <div class="fields">
+            <div class="field">
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="So she knows who is writing">
+            </div>
+            <div class="field">
+              <label for="note">Anything she should know</label>
+              <textarea id="note" name="note" placeholder="A date you need it done by, a photo you will send, a question about price"></textarea>
+            </div>
+          </div>
+          <p class="alt-book">Prefer to pick an exact time yourself? <a href="https://book.squareup.com/appointments/t262ifisczopzd/location/L2ZT6T0TQGRCT/services" target="_blank" rel="noopener">Book on her Square page</a> instead.</p>
+        </form>
+        <aside class="preview" aria-label="Your WhatsApp message preview">
+          <h3>Your message to Viviane</h3>
+          <div class="bubble" id="bubble" aria-live="polite"></div>
+          <a class="btn btn-wa" id="send" href="#" target="_blank" rel="noopener">Open WhatsApp with this message</a>
+          <small>Nothing is booked yet. Viviane replies herself with open times and confirms the price for your hair before you commit. Sending a photo of your hair today, and one of the look you love, helps her answer faster.</small>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="specialties">
+    <div class="wrap">
+      <h2 class="title">What she is known for</h2>
+      <p class="lede">Her bio says it in three words, in Spanish: extensiones, mechas y cortes. Extensions, highlights and cuts, done by the same person from consultation to finish.</p>
+      <div class="spec-grid">
+        <article class="spec">
+          <div class="bar" style="background:linear-gradient(90deg,#6b3d1e,#e6bc7d)"></div>
+          <h3>Extensions</h3>
+          <p>Custom extensions designed to blend into the color result, for length, volume and movement that still looks like your own hair. Maintenance is part of the craft: one client returned after five weeks and the work still held.</p>
+          <a href="#book" data-pick="f-blonde">Ask about extensions</a>
+        </article>
+        <article class="spec">
+          <div class="bar" style="background:linear-gradient(90deg,#2a1a10,#c98a4b,#e6bc7d)"></div>
+          <h3>Highlights</h3>
+          <p>Morena iluminada is her signature: base and ends harmonized so the light sits where your face needs it, growing out soft instead of striped. Copper transformations get the same care, shine first.</p>
+          <a href="#book" data-pick="f-morena">Ask about highlights</a>
+        </article>
+        <article class="spec">
+          <div class="bar" style="background:linear-gradient(90deg,#170d07,#8a5527)"></div>
+          <h3>Cuts and care</h3>
+          <p>Personalized cuts, Brazilian keratin, hair botox and hydration treatments, chosen for the health of the hair in front of her, not from a package menu. Licensed in Orlando.</p>
+          <a href="#book" data-pick="f-cut">Ask about a cut</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="light" id="work">
+    <div class="wrap">
+      <h2 class="title">Recent work, in her own feed</h2>
+      <p class="lede">No stock photos here. These are her latest transformations, posted from the suite. Tap through and judge the hair yourself.</p>
+      <div class="work-list">
+        <a class="work" href="https://www.instagram.com/p/Dg0D_0JJdln/" target="_blank" rel="noopener">
+          <time datetime="2026-12-11">Dec 11, 2026</time>
+          <div><h3>Morena iluminada with a custom extension</h3><p>Base and ends harmonized, then an extension designed to disappear into the result. Longer, fuller, still natural.</p></div>
+          <span class="see">See the post</span>
+        </a>
+        <a class="work" href="https://www.instagram.com/p/DgXpPAEJYw_/" target="_blank" rel="noopener">
+          <time datetime="2026-11-30">Nov 30, 2026</time>
+          <div><h3>Blonde to copper</h3><p>A full color change with shine and personality, shown before and after so you can see exactly what changed.</p></div>
+          <span class="see">See the post</span>
+        </a>
+        <a class="work" href="https://www.instagram.com/p/DfFKLJWEUti/" target="_blank" rel="noopener">
+          <time datetime="2026-10-29">Oct 29, 2026</time>
+          <div><h3>Extension maintenance at five weeks</h3><p>Why she trusts her extension technique, documented on a returning client, tape-ins and all.</p></div>
+          <span class="see">See the post</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <h2 class="title">Services and time in the chair</h2>
+      <p class="lede">From her Square booking page. Where the price depends on your hair, it says so, and she confirms it with you before the appointment.</p>
+      <div class="menu" id="menu"></div>
+      <p class="menu-note">Prices and durations as listed on her Square page when this preview was checked on December 19, 2026. Extension maintenance starts at $280. If your hair needs something not listed here, ask her on WhatsApp.</p>
+    </div>
+  </section>
+
+  <section class="light" id="visit">
+    <div class="wrap">
+      <h2 class="title">Visit the suite</h2>
+      <div class="visit" style="margin-top:40px">
+        <div>
+          <h3>Where</h3>
+          <p><strong>Viviane Hairstylist</strong><br>12211 Regency Village Dr, Suite 12<br>Orlando, FL 32821<br>Inside MNA Salon Suites</p>
+          <p style="margin-top:18px"><a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&query=Viviane+Hairstylist+12211+Regency+Village+Dr+Orlando+FL+32821" target="_blank" rel="noopener">Open in Google Maps</a></p>
+          <p style="margin-top:18px">WhatsApp and phone: <a href="tel:+14072852243" style="font-weight:700;color:var(--ink)">(407) 285-2243</a><br>Instagram: <a href="https://www.instagram.com/hairstylistsviviane" target="_blank" rel="noopener" style="font-weight:700;color:var(--ink)">@hairstylistsviviane</a></p>
+          <p style="margin-top:14px">She posts and books in Portuguese and Spanish, and her Orlando clients write to her in English too. Write in the language you think in.</p>
+        </div>
+        <div>
+          <h3>Hours</h3>
+          <ul>
+            <li><span>Tuesday to Friday</span><span>9:30 AM to 5:00 PM</span></li>
+            <li><span>Saturday</span><span>10:00 AM to 5:00 PM</span></li>
+            <li><span>By appointment</span><span>WhatsApp or Square</span></li>
+          </ul>
+          <p style="margin-top:18px">Color and extension work takes hours, not minutes. A full highlight or balayage is booked as a four-hour appointment, so plan the day around it and let her work without rushing your hair.</p>
+        </div>
+      </div>
+      <div class="faq">
+        <h2 class="title" style="font-size:clamp(30px,4vw,44px)">Before you book</h2>
+        <details>
+          <summary>Why do some services say price varies?</summary>
+          <p>Because length, density and color history change the work. A balayage on virgin brunette hair is a different job from correcting three tones of old color. Send Viviane a photo of your hair today and the look you want, and she confirms the price before you sit down.</p>
+        </details>
+        <details>
+          <summary>How often do extensions need maintenance?</summary>
+          <p>Her own post documents a client returning after five weeks for maintenance, with the technique holding up. Your interval depends on your hair and the method, and she will tell you honestly at the first appointment.</p>
+        </details>
+        <details>
+          <summary>WhatsApp or Square, which is better?</summary>
+          <p>Square if you know the service and want to lock an exact time. WhatsApp if you are changing color, adding extensions, or are not sure what your hair needs. For a transformation, the photo conversation first saves everyone a surprise.</p>
+        </details>
+        <details>
+          <summary>Is it really Viviane who replies?</summary>
+          <p>Yes. This is a one-chair suite and the number on this page is hers. Replies come between clients, so a few hours of silence usually means she is mid-balayage, not ignoring you.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="foot-name">Viviane</p>
+    <div class="foot-grid">
+      <span>Extensions, highlights and cuts in Orlando, FL</span>
+      <span><a href="https://wa.me/14072852243" target="_blank" rel="noopener">WhatsApp (407) 285-2243</a></span>
+      <span><a href="https://www.instagram.com/hairstylistsviviane" target="_blank" rel="noopener">@hairstylistsviviane</a></span>
+      <span><a href="https://book.squareup.com/appointments/t262ifisczopzd/location/L2ZT6T0TQGRCT/services" target="_blank" rel="noopener">Book on Square</a></span>
+    </div>
+    <p style="margin-top:26px;font-size:13.5px;color:#a98d6d">Preview prepared for Viviane Hairstylist. Facts and prices checked against her Instagram, Square booking page and Google profile on December 19, 2026.</p>
+  </div>
+</footer>
+
+<div class="sticky-cta"><a class="btn btn-wa" href="#book">Build your appointment</a></div>
+
+<script>
+const services=[
+  ["Haircut","1 hr 10 min","$110"],
+  ["Blowout","40 min or more","Price varies"],
+  ["Root touchup with blowout","1 hr 30 min","$150"],
+  ["Toner with blowout","1 hr 10 min","$120"],
+  ["Full highlight","4 hr or more","Price varies"],
+  ["Balayage","4 hr or more","Price varies"],
+  ["Full color","2 hr 30 min or more","Price varies"],
+  ["Brazilian keratin","2 hr 50 min or more","Price varies"],
+  ["Hair botox","3 hr or more","Price varies"],
+  ["Nutrition and hydration","50 min","$45"],
+  ["Frizz control treatment","30 min","$130"],
+  ["Extension maintenance","3 hr 30 min","From $280"]
+];
+document.getElementById('menu').innerHTML=services.map(([n,d,p])=>
+  `<div class="menu-item"><div><h3>${n}</h3><p>${d}</p></div><span class="price">${p}</span></div>`).join('');
+
+const bubble=document.getElementById('bubble');
+const send=document.getElementById('send');
+function picked(name){return document.querySelector(`input[name="${name}"]:checked`)}
+function update(){
+  const finish=picked('finish'), current=picked('current'), day=picked('day');
+  const name=document.getElementById('name').value.trim();
+  const note=document.getElementById('note').value.trim();
+  let msg=`Hi Viviane!${name?` This is ${name}.`:''} I found you through your website.\n\nI'd like ${finish.value}. My hair today is ${current.value}. ${day.value} works best for me.\n\nCould you tell me your open times and confirm the price for my hair? I can send a photo of my hair and the look I love.`;
+  if(note) msg+=`\n\nOne more thing: ${note}`;
+  bubble.textContent=msg;
+  send.href='https://wa.me/14072852243?text='+encodeURIComponent(msg);
+}
+document.getElementById('composer').addEventListener('input',update);
+document.querySelectorAll('[data-pick]').forEach(a=>a.addEventListener('click',()=>{
+  const el=document.getElementById(a.dataset.pick);
+  if(el){el.checked=true;update();}
+}));
+update();
+</script>
+</body>
+</html>
